@@ -1,0 +1,67 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "ukraine": "Ukraine",
+    "cases": "Cases",
+    "consultants": "Consultants",
+    "blog": "Blog",
+    "media": "Media",
+    "opportunities": "Opportunities",
+    "contact": "Contact",
+    "requestCall": "Request a Call",
+    "allServices": "All Services"
+  },
+  "home": {
+    "heroHeadline": "Healthcare strategy where it counts.",
+    "heroTagline": "Medicorex advises MedTech founders, investors, health systems, and international donors on the decisions that determine whether healthcare projects succeed at scale.",
+    "heroCtaPrimary": "Request a Call",
+    "heroCtaSecondary": "Explore Services",
+    "credentialBar": "Engaged with",
+    "servicesHeading": "Four practice areas. One integrated advisory approach.",
+    "casesHeading": "Selected work",
+    "blogHeading": "From the desk of Olena Chernenko",
+    "opportunitiesHeading": "Investment & Partnership Opportunities",
+    "testimonialsHeading": "What clients say",
+    "ctaHeading": "Every project starts with a conversation."
+  },
+  "services": {
+    "hubTitle": "Services",
+    "hubHeadline": "Advisory across the full healthcare value chain"
+  },
+  "cases": {
+    "title": "Case Studies",
+    "headline": "Selected engagements",
+    "filters": {
+      "brand": "Brand",
+      "region": "Region",
+      "projectType": "Project type",
+      "status": "Status"
+    },
+    "ndaNote": "NDA-protected cases are listed with anonymised descriptions. Full scope and outcomes are available to qualified enquirers upon request."
+  },
+  "contact": {
+    "title": "Contact",
+    "headline": "Start a conversation",
+    "tagline": "Describe your challenge or enquiry. We respond within 24 hours on business days.",
+    "fields": {
+      "name": "Name",
+      "organisation": "Organisation",
+      "country": "Country",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message"
+    },
+    "submit": "Send message",
+    "sending": "Sending…",
+    "success": "Message received",
+    "successNote": "We will review your message and respond within 24 hours on business days."
+  },
+  "footer": {
+    "tagline": "International healthcare advisory firm. Strategy, analytics, and implementation across MedTech, public health, and medical business.",
+    "services": "Services",
+    "company": "Company",
+    "contact": "Contact",
+    "copyright": "All rights reserved."
+  }
+}

@@ -1,0 +1,155 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Numeric font-weight aliases */
+@layer utilities {
+  .font-400 { font-weight: 400; }
+  .font-600 { font-weight: 600; }
+  .font-700 { font-weight: 700; }
+  .font-800 { font-weight: 800; }
+  .font-900 { font-weight: 900; }
+}
+
+/* CSS custom properties */
+:root {
+  --color-blue:     #2A419A;
+  --color-red:      #EF4340;
+  --color-dark:     #414042;
+  --color-navy:     #0D1B3E;
+  --color-teal:     #028090;
+  --color-gold:     #C9932A;
+  --color-white:    #FFFFFF;
+  --color-offwhite: #F4F8FA;
+}
+
+/* Base */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    @apply font-gilroy text-dark bg-white;
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-gilroy;
+  }
+
+  h1 { @apply text-h1; }
+  h2 { @apply text-h2; }
+  h3 { @apply text-h3; }
+
+  a {
+    @apply transition-colors duration-200;
+  }
+
+  ::selection {
+    background: #2A419A22;
+  }
+}
+
+/* Utility classes */
+@layer components {
+  .section-wrapper {
+    @apply mx-auto max-w-content px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-py {
+    @apply py-16 md:py-24;
+  }
+
+  .section-py-sm {
+    @apply py-10 md:py-16;
+  }
+
+  /* Hero dark */
+  .hero-dark {
+    @apply bg-navy text-white;
+  }
+
+  /* Card surface */
+  .card {
+    @apply bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow duration-300;
+  }
+
+  .card-dark {
+    @apply bg-navy/80 rounded-2xl border border-white/10 text-white;
+  }
+
+  /* Buttons */
+  .btn-primary {
+    @apply inline-flex items-center gap-2 bg-blue text-white font-gilroy font-700 px-6 py-3 rounded-lg
+           hover:bg-blue-700 transition-colors duration-200 text-sm tracking-wide;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center gap-2 border border-white/40 text-white font-gilroy font-600 px-6 py-3 rounded-lg
+           hover:border-white hover:bg-white/10 transition-all duration-200 text-sm tracking-wide;
+  }
+
+  .btn-outline-dark {
+    @apply inline-flex items-center gap-2 border border-blue text-blue font-gilroy font-600 px-6 py-3 rounded-lg
+           hover:bg-blue hover:text-white transition-all duration-200 text-sm tracking-wide;
+  }
+
+  .btn-red {
+    @apply inline-flex items-center gap-2 bg-red text-white font-gilroy font-700 px-6 py-3 rounded-lg
+           hover:bg-red/80 transition-colors duration-200 text-sm tracking-wide;
+  }
+
+  /* Tags */
+  .tag {
+    @apply inline-flex items-center text-xs font-gilroy font-600 px-3 py-1 rounded-full;
+  }
+
+  .tag-blue  { @apply tag bg-blue/10 text-blue; }
+  .tag-teal  { @apply tag bg-teal/10 text-teal; }
+  .tag-gold  { @apply tag bg-gold/10 text-gold; }
+  .tag-red   { @apply tag bg-red/10 text-red; }
+  .tag-gray  { @apply tag bg-gray-100 text-dark; }
+  .tag-navy  { @apply tag bg-navy text-white; }
+
+  /* Section label */
+  .eyebrow {
+    @apply text-xs font-gilroy font-700 uppercase tracking-[0.15em] text-blue;
+  }
+
+  .eyebrow-light {
+    @apply text-xs font-gilroy font-700 uppercase tracking-[0.15em] text-teal;
+  }
+
+  /* Divider */
+  .divider {
+    @apply border-t border-gray-100;
+  }
+
+  /* Section rule — short teal horizontal line before section headings */
+  .section-rule {
+    @apply block w-10 mb-4;
+    height: 2px;
+    background-color: #028090;
+  }
+
+  /* Rich text body */
+  .prose-advisory {
+    @apply text-dark/80 leading-relaxed;
+  }
+  .prose-advisory h2 { @apply text-h2 text-navy mt-10 mb-4; }
+  .prose-advisory h3 { @apply text-h3 text-navy mt-8 mb-3; }
+  .prose-advisory p  { @apply mb-4; }
+  .prose-advisory ul { @apply list-disc pl-6 mb-4 space-y-1; }
+  .prose-advisory ol { @apply list-decimal pl-6 mb-4 space-y-1; }
+  .prose-advisory strong { @apply font-700 text-navy; }
+  .prose-advisory a  { @apply text-blue underline hover:text-blue-700; }
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #f4f8fa; }
+::-webkit-scrollbar-thumb { background: #2A419A44; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #2A419A88; }
